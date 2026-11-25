@@ -1,0 +1,57 @@
+/* ==========================================
+   SAFILINK — PHP CLEANER PORTAL ADDITIONS
+   ========================================== */
+
+.dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 5%;
+    background: linear-gradient(170deg, #142d4e, #10253d);
+    color: white;
+    box-shadow: 0 8px 25px rgba(20, 45, 78, 0.12);
+}
+
+.dashboard-header .logo {
+    font-size: 23px;
+    font-weight: 850;
+    letter-spacing: -0.8px;
+    color: white;
+}
+
+.dashboard-header .logo span {
+    color: #b8d8c0;
+}
+
+.dashboard-header .user-info {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #dce9df;
+}
+
+.dashboard-header .logout-btn {
+    padding: 10px 18px;
+    border-radius: 10px;
+    background: #b8d8c0;
+    color: #142d4e;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.dashboard-header .logout-btn:hover {
+    background: #dce9df;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

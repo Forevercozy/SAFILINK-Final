@@ -1,0 +1,82 @@
+/* ==========================================
+   SAFILINK — PHP CUSTOMER PORTAL ADDITIONS
+   ========================================== */
+
+:root {
+    --customer-navy: #142d4e;
+    --customer-navy-dark: #0b1e35;
+    --customer-sage: #b8d8c0;
+    --customer-mint: #dce9df;
+}
+
+.dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 5%;
+    background: linear-gradient(160deg, var(--customer-navy) 0%, var(--customer-navy-dark) 100%);
+    color: white;
+    box-shadow: 0 8px 25px rgba(20, 45, 78, 0.12);
+}
+
+.dashboard-header .logo {
+    font-size: 23px;
+    font-weight: 850;
+    letter-spacing: -0.8px;
+    color: white;
+}
+
+.dashboard-header .logo span {
+    color: var(--customer-sage);
+}
+
+.dashboard-header .user-info {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--customer-mint);
+}
+
+.dashboard-header .logout-btn {
+    padding: 10px 18px;
+    border-radius: 10px;
+    background: var(--customer-sage);
+    color: var(--customer-navy);
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.dashboard-header .logout-btn:hover {
+    background: var(--customer-mint);
+    transform: translateY(-2px);
+}
+
+.dashboard-container .auth-submit {
+    border-radius: 10px;
+    background: var(--customer-navy);
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.dashboard-container .auth-submit:hover {
+    background: #275d4a;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard-container > div[style*="grid-template-columns"] {
+        grid-template-columns: 1fr !important;
+    }
+}
