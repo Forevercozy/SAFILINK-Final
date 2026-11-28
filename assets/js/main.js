@@ -67,23 +67,19 @@ if (searchForm) {
             document.getElementById("location")?.value.trim() || "";
 
         const service =
-            document.getElementById("service")?.value || "";
+            document.getElementById("service")?.value || "all";
 
-        if (!location || !service) {
-            if (searchFeedback) {
-                searchFeedback.textContent =
-                    "Please enter your location and select a service.";
-            }
-            return;
-        }
+        const availability =
+            document.getElementById("availability")?.value || "all";
 
         const params = new URLSearchParams({
             location: location,
-            service: service
+            service: service,
+            availability: availability
         });
 
         window.location.href =
-            `find-cleaner.html?${params.toString()}`;
+            `find-cleaner.php?${params.toString()}`;
     });
 }
 
@@ -340,3 +336,4 @@ if (document.readyState === "loading") {
 } else {
     initializeBlock3();
 }
+```[cite: 17]
